@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.WellnessApp" parent="Theme.Material3.DayNight">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/wellness_primary</item>
+        <item name="colorPrimaryVariant">@color/wellness_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/wellness_accent</item>
+        <item name="colorSecondaryVariant">@color/wellness_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+    <style name="Theme.WellnessApp.AppBarOverlay" parent="ThemeOverlay.Material3.Dark.ActionBar" />
+
+    <style name="Theme.WellnessApp.PopupOverlay" parent="ThemeOverlay.Material3.Light" />
+    
+    <!-- Launch Screen Theme -->
+    <style name="Theme.WellnessApp.Launch" parent="Theme.WellnessApp">
+        <item name="android:windowBackground">@color/wellness_primary</item>
+        <item name="android:statusBarColor">@color/wellness_primary_dark</item>
+        <item name="android:navigationBarColor">@color/wellness_primary</item>
+    </style>
+</resources>

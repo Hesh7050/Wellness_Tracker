@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Exclude sensitive data from cloud backup -->
+        <exclude domain="sharedpref" path="wellness_app.xml"/>
+    </cloud-backup>
+    <device-transfer>
+        <!-- Allow device transfer of wellness data -->
+        <include domain="sharedpref" path="wellness_app.xml"/>
+    </device-transfer>
+</data-extraction-rules>
